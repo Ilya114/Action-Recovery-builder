@@ -1,6 +1,14 @@
 # Use Github Action to compile Recovery
 
-- Support ~~OFRP~~, SHRP, TWRP compilation and production
+- Support TWRP, SHRP compilation and production
+
+---
+
+## OrangeFox is [here](https://github.com/azwhikaru/Action-OFRP-Builder)
+
+---
+
+## I can't help you with Device Tree problems! Issues that do not indicate script errors will be closed!
 
 ---
 
@@ -117,5 +125,4 @@ Can be downloaded at [Release](../../releases)
 ## Remark
 
 #### TeamWin Recovery Project: https://github.com/minimal-manifest-twrp
-#### OrangeFox Recovery Project: https://gitlab.com/OrangeFox/Manifest
-#### SKYHAWK Recovery Project: https://github.com/SHRP/platform_manifest_twrp_omni
+#### SKYHAWK Recovery Project: https://github.com/SHRP/manifest
